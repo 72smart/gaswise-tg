@@ -1,0 +1,14 @@
+{
+  "name": "GasWise",
+  "short_name": "GasWise",
+  "description": "Save gas fees. Earn airdrops.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#ef4444",
+  "icons": [{
+    "src": "/icon.png",
+    "sizes": "512x512",
+    "type": "image/png"
+  }]
+}

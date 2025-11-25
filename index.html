@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GasWise</title>
+  <meta name="telegram-app-title" content="GasWise">
+  <meta name="telegram-app-description" content="Save gas fees. Earn $100.">
+  <link rel="manifest" href="/manifest.json">
+  <style>
+    body { background: #000; color: #fff; font-family: sans-serif; margin: 0; padding: 15px; }
+    .container { max-width: 800px; margin: 0 auto; }
+    .header { text-align: center; margin: 20px 0; }
+    h1 { font-size: 1.8rem; background: linear-gradient(90deg, red, gold); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .btn { display: block; background: red; color: white; padding: 12px; margin: 10px 0; text-align: center; text-decoration: none; border-radius: 8px; }
+    .card { background: #111; padding: 18px; margin: 15px 0; border-radius: 12px; border: 1px solid #333; }
+    .task-item { background: #1a1a1a; padding: 15px; margin: 12px 0; border-radius: 10px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>GasWise</h1>
+      <p>Earn $2–$100 for completing tasks</p>
+    </div>
+
+    <div class="card">
+      <h2>🔥 Hot Tasks</h2>
+      
+      <div class="task-item">
+        <h3>✅ Binance</h3>
+        <p>Sign up → $100 bonus</p>
+        <a href="https://www.binance.com/en/register?ref=YOUR_BINANCE_ID" class="btn" target="_blank">Claim $100</a>
+      </div>
+      
+      <div class="task-item">
+        <h3>✅ Pocket Option</h3>
+        <p>Sign up → $2 + $50 free</p>
+        <a href="https://pocketoption.com/?aff=YOUR_POCKET_ID" class="btn" style="background:orange;color:black;" target="_blank">Claim $2</a>
+      </div>
+      
+      <div class="task-item">
+        <h3>✅ $72 Token</h3>
+        <p>Join waitlist → $5 free</p>
+        <a href="#" class="btn">Join Waitlist</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script>
+    if (window.Telegram?.WebApp) {
+      Telegram.WebApp.ready();
+      Telegram.WebApp.expand();
+      Telegram.WebApp.BackButton.show();
+      Telegram.WebApp.BackButton.onClick(() => Telegram.WebApp.close());
+    }
+  </script>
+</body>
+</html>
